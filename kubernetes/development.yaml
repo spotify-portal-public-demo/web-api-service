@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: web-api-service
-          image: ghcr.io/spotify-portal-public-demo/web-api-service:main-0af77860-1747325356 # {"$imagepolicy": "flux-system:web-api-service"}
+          image: ghcr.io/spotify-portal-public-demo/web-api-service:main-9d4773b3-1761225818 # {"$imagepolicy": "flux-system:web-api-service"}
           imagePullPolicy: Always
           resources:
             requests:
