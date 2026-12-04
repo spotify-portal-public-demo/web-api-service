@@ -28,7 +28,7 @@
     <url/>
   </scm>
   <properties>
-    <java.version>21</java.version>
+    <java.version>26</java.version>
   </properties>
   <dependencies>
     <dependency>
@@ -57,5 +57,17 @@
       </plugin>
     </plugins>
   </build>
+
+  <profiles>
+    <profile>
+      <id>jdk-compat</id>
+      <activation>
+        <jdk>(,26)</jdk>
+      </activation>
+      <properties>
+        <maven.compiler.release>21</maven.compiler.release>
+      </properties>
+    </profile>
+  </profiles>
 
 </project>
