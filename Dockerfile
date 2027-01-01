@@ -1,4 +1,4 @@
-FROM amazoncorretto:21-alpine
+FROM eclipse-temurin:26-jre-alpine
 ENTRYPOINT ["/usr/bin/web-api-service.sh"]
 
 COPY web-api-service.sh /usr/bin/web-api-service.sh
